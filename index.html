@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lupita Works - Unity Asset Publisher</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --surface-color: #1e1e1e;
+            --accent-color: #00e5ff;
+            --text-main: #e0e0e0;
+            --text-muted: #9e9e9e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 2rem;
+            background-color: var(--surface-color);
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+            header h1 {
+                font-size: 2.5rem;
+                margin-bottom: 0.5rem;
+                color: #ffffff;
+            }
+
+            header p {
+                color: var(--accent-color);
+                font-size: 1.2rem;
+                font-weight: bold;
+            }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #333;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Portfolio Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .portfolio-item {
+            background-color: var(--surface-color);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            border: 1px solid #333;
+        }
+
+            .portfolio-item:hover {
+                transform: translateY(-5px);
+                border-color: var(--accent-color);
+            }
+
+        .portfolio-img {
+            width: 100%;
+            height: 200px;
+            background-color: #2a2a2a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .portfolio-content {
+            padding: 1.5rem;
+        }
+
+            .portfolio-content h3 {
+                color: #ffffff;
+                margin-bottom: 0.5rem;
+            }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: var(--surface-color);
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #333;
+        }
+
+            .contact-section p {
+                margin-bottom: 1rem;
+                font-size: 1.1rem;
+            }
+
+        .email-link {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #000000;
+            padding: 10px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+
+            .email-link:hover {
+                background-color: #00b3cc;
+            }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Lupita Works</h1>
+        <p>Technical Art & Unity Asset Development</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Work Samples & Assets</h2>
+        <div class="portfolio-grid">
+
+            <!-- Item 1: Ultimate Retro Displays -->
+            <div class="portfolio-item">
+                <div class="portfolio-img">
+                    [ Product Image / Screenshot ]
+                </div>
+                <div class="portfolio-content">
+                    <h3>Ultimate Retro Displays</h3>
+                    <p>AAA-quality, physically accurate CRT and LCD shaders for Unity URP. Features volumetric glass parallax, spherical normal math, and authentic RGB phosphor masks.</p>
+                </div>
+            </div>
+
+            <!-- Item 2: Placeholder for future work -->
+            <div class="portfolio-item">
+                <div class="portfolio-img">
+                    [ Portfolio Image ]
+                </div>
+                <div class="portfolio-content">
+                    <h3>3D Environments & Shaders</h3>
+                    <p>Custom stylized rendering solutions, environmental design, and technical art tailored for modern game engines.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <h2>Support & Contact</h2>
+        <div class="contact-section">
+            <p>If you need technical support for any of our Asset Store packages, have a business inquiry, or require custom shader work, please contact us via email.</p>
+            <p><strong>Support Email:</strong> contacto@lupitaworks.com</p>
+            <br>
+            <a href="mailto:contacto@lupitaworks.com" class="email-link">Contact Support</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Lupita Works. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
